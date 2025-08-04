@@ -1,0 +1,11 @@
+.venv
+venv
+.env
+__pycache__/
+*.pyc
+input/
+interview_sheets/
+churn_analysis_sheets/
+resumes/
+*.xlsx
+

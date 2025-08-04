@@ -1,0 +1,12 @@
+langchain
+openai
+pdfplumber
+python-docx
+spacy
+pandas
+langgraph
+PyPDF2
+python-dotenv
+streamlit
+openpyxl
+# Additional libraries for specific functionalities
